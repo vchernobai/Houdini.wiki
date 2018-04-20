@@ -29,4 +29,4 @@ removepoint(0, @ptnum);
 
 ***
 
-[a](https://github.com/vchernobai/test/wiki/AAA)
+Еще ссылка [a](https://github.com/vchernobai/test/wiki/AAA)
