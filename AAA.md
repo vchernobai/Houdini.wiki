@@ -1,3 +1,3 @@
 AAAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaAAAAaaaaAaaaAAaaaaaaaaaaaaaAaAa
 
-![](https://github.com/vchernobai/test/blob/master/blue.png)
+![Blue](https://github.com/vchernobai/test/blob/master/blue.png)
