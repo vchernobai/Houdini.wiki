@@ -5,3 +5,8 @@ Welcome to the test wiki!
 Вот можно ссылки вставлять:
 [Link #1](https://github.com/vchernobai/test/wiki/Link1)
 
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
