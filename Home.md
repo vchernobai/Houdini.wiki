@@ -1,8 +1,7 @@
 Welcome to the test wiki!
 
+Можно тут предложить документацию вести
 
-* aa
-1. bb
-
+Вот можно ссылки вставлять:
 [Link #1](https://github.com/vchernobai/test/wiki/Link1)
 
