@@ -28,3 +28,7 @@ removepoint(0, @ptnum);
 ```
 
 ***
+
+[a](https://github.com/vchernobai/test/wiki/AAA)
+
+`aaa`
