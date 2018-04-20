@@ -7,7 +7,7 @@ Welcome to the test wiki!
 
 ***
 
-```ruby
+```c++
 vector vec1, vec2; 
 
 int pt1 = neighbour(0, @ptnum, 0); 
