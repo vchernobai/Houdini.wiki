@@ -15,9 +15,9 @@ float dot = dot(vec1, vec2);
 int numneibours = neighbourcount(0, @ptnum); 
 
 if (numneibours == 2) { 
-if (dot <= -ch("threshold")) { 
-removepoint(0, @ptnum); 
-} 
+    if (dot <= -ch("threshold")) { 
+        removepoint(0, @ptnum); 
+    } 
 } 
 ```
 
