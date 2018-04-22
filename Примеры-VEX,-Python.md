@@ -28,7 +28,6 @@ if (numneighbours == 2) {
 <img src="https://github.com/vchernobai/test/blob/master/img/examples/basicPlant_pic1.png" width="384">
 
 [Скачать hip-файл](https://github.com/vchernobai/test/blob/master/scenes/basicPlant.hip)
-[Скачать hip-файл](D:/basicPlant.hip)
 
 ***
 
