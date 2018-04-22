@@ -12,7 +12,7 @@ vec2 = normalize(@P - point(0, "P", pt2));
 
 float dot = dot(vec1, vec2); 
 
-int numneghibours = neighbourcount(0, @ptnum); 
+int numneighbours = neighbourcount(0, @ptnum); 
 
 if (numneighbours == 2) { 
     if (dot <= -ch("threshold")) { 
