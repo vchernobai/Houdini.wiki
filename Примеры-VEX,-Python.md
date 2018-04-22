@@ -20,5 +20,3 @@ removepoint(0, @ptnum);
 } 
 } 
 ```
-
-Вернуться домой [Home](https://github.com/vchernobai/test/wiki)
