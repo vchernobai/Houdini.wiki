@@ -24,7 +24,7 @@ if (numneighbours == 2) {
 ***
 
 Пример сцены поцедурного роста растения
-
+https://github.com/vchernobai/test/blob/master/img/examples/basicPlant_pic1.png
 [Скачать hip-файл](https://github.com/vchernobai/test/blob/master/scenes/basicPlant.hip)
 
 ***
