@@ -2,7 +2,7 @@
 
 `Из-за особенности отличий точек и вершин в Houdini, при создании процедурной геометрии, увеличивается количество вершин раза в три-четыре. Чтобы этого избежать необходимо в Unity в настройках Houdini Engine - Settings Window во вкладке Cooking снять галочку Split Points by Vertex Attributes. И тогда все атрибуты с вершин перейдут на точки, что может вызвать их неправильную работу. В таком случае в Houdini нужно настроить работу ассета на точках вместо вершин. И такие ноды, как Fuse, нужно использовать с осторожностью.`
 
-<img src="https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png" width="512">
+<img src="https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png">
 
  
 
