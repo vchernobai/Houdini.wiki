@@ -1,6 +1,11 @@
 ### Увеличение количества вершин в несколько раз в Houdini и Unity (Houdini)
 
 `Из-за особенности отличий точек и вершин в Houdini, при создании процедурной геометрии, увеличивается количество вершин раза в три-четыре`
+
+![](https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png)
+
+<img src="https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png" width="384">
+
  
 
 ### Назначение материала в Unity на процедурную геометрию (Digital Asset / UI)
