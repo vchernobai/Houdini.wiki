@@ -1,9 +1,7 @@
 ### Увеличение количества вершин в несколько раз в Houdini и Unity (Houdini)
 
-`Из-за особенности отличий точек и вершин в Houdini, при создании процедурной геометрии, увеличивается количество вершин раза в три-четыре`
-
+`Из-за особенности отличий точек и вершин в Houdini, при создании процедурной геометрии, увеличивается количество вершин раза в три-четыре. Чтобы этого избежать необходимо в Unity в настройках Houdini Engine - Settings Window во вкладке Cooking снять галочку Split Points by Vertex Attributes> `
 ![](https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png)
-
 <img src="https://github.com/vchernobai/test/blob/master/img/faq/faq_pic1.png" width="384">
 
  
