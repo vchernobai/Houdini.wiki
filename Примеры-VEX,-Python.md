@@ -23,7 +23,7 @@ if (numneighbours == 2) {
 
 ***
 
-Пример сцены поцедурного роста растения
+Пример сцены процедурного роста растения
 
 <img src="https://github.com/vchernobai/test/blob/master/img/examples/basicPlant_pic1.png" width="384">
 
