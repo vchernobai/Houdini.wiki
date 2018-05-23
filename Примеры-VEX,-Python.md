@@ -22,3 +22,23 @@ if (numneighbours == 2) {
 ```
 
 ***
+
+Создание UV на кривой
+
+```c++
+
+int npts[] = primpoints(0, 0);
+int numberOfPoints = len(npts);
+int i = 0;
+vector sum = {0,0,0};
+
+foreach(int npt; npts) {
+    if (npt != 0) {
+        vector p_p = point(0, "P" , npt) - point(0, "P" , npt-1);
+        float length = length(p_p);
+        sum += set(length, 0, 0);
+        setpointattrib(0, "uv", npt, sum, "set");        
+    }
+}
+
+```
