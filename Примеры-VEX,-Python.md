@@ -23,7 +23,7 @@ if (numneighbours == 2) {
 
 ***
 
-Создание UV на кривой (Detail Wrangler)
+Создание UV координат на кривой (Detail Wrangler)
 
 ```c++
 
