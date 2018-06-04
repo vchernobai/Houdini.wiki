@@ -1,5 +1,7 @@
 ch(strcat("../CONTROLS/rot", detail(-1, "iteration", 0)+1))+1
 
+***
+
 Удаление точек между гранями с низким порогом угла между ними (Point Wrangler)
 
 ```c++
