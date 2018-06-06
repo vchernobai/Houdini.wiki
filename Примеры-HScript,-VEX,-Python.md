@@ -1,5 +1,8 @@
+Использование Multiparm Block
+
+>Экспрешн для использования внутри foreach'а
 ```c++
-ch(strcat("../CONTROLS/rot", detail(-1, "iteration", 0)+1))
+ch(strcat("../Parm", detail(-1, "iteration", 0)+1))
 ```
 
 ***
