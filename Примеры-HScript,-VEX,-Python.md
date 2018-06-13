@@ -70,7 +70,7 @@ def foo():
 
     # if preset equal what we need, set parameter
     if preset[0].eval() == 1:
-                hou.pwd().parm('parm').set(5)
+        hou.pwd().parm('parm').set(5)
         
     if preset[0].eval() == 2:
         hou.pwd().parm('parm').set(10)
