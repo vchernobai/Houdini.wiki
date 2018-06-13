@@ -68,7 +68,7 @@ def foo():
     # get preset order from presets list
     preset = hou.pwd().globParms('preset', True)
 
-    # if preset equal what we need, set parameter
+    # if preset equal what we need, set parameters
     if preset[0].eval() == 1:
         hou.pwd().parm('parm1').set(1.0)
         hou.pwd().parm('parm2').set(3.14159)
