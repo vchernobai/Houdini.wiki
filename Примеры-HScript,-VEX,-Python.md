@@ -53,7 +53,7 @@ foreach(int npt; npts) {
 
 ***
 
-### Назначение пресетов в диджитал ассете 
+### Назначение пресетов в диджитал ассете (Python)
 
 >Edit Operator Type Properties / Scripts
 
