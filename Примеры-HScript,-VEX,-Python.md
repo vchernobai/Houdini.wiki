@@ -57,7 +57,7 @@ foreach(int npt; npts) {
 
 >Edit Operator Type Properties / Scripts
 
-Event Handler - Python Module 
+>Event Handler - Python Module 
 
 ```python
 hou.pwd().hdaModule().foo()
