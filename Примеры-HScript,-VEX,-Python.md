@@ -61,11 +61,11 @@ hou.pwd().hdaModule().foo()
 ```
 ```python
 def foo():
-    parms = hou.pwd().globParms('preset', True)
+    preset = hou.pwd().globParms('preset', True)
     
-    if parms[0].eval() == 1:
+    if preset[0].eval() == 1:
         hou.pwd().parm('parm').set(5)
         
-    if parms[0].eval() == 2:
+    if preset[0].eval() == 2:
         hou.pwd().parm('parm').set(10)
 ```
