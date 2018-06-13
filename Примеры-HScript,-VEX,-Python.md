@@ -1,4 +1,4 @@
-Использование Multiparm Block (Hscript)
+### Использование Multiparm Block (Hscript)
 
 >Экспрешн для использования внутри foreach'а
 ```c++
@@ -31,7 +31,7 @@ if (numneighbours == 2) {
 
 ***
 
-Создание UV координат на кривой (Detail Wrangler)
+### Создание UV координат на кривой (Detail Wrangler)
 
 ```c++
 
@@ -53,9 +53,10 @@ foreach(int npt; npts) {
 
 ***
 
-Назначение пресетов в диджитал ассете 
+### Назначение пресетов в диджитал ассете 
 
-Edit Operator Type Properties / Scripts
+>Edit Operator Type Properties / Scripts
+
 Event Handler - Python Module 
 
 ```python
