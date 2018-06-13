@@ -1,4 +1,4 @@
-Использование Multiparm Block
+Использование Multiparm Block (Hscript)
 
 >Экспрешн для использования внутри foreach'а
 ```c++
@@ -53,12 +53,15 @@ foreach(int npt; npts) {
 
 ***
 
-Назначение пресетов в диджитал ассете
+Назначение пресетов в диджитал ассете 
+
+Edit Operator Type Properties / Scripts
+Event Handler - Python Module 
 
 ```python
 hou.pwd().hdaModule().foo()
-
 ```
+
 ```python
 def foo():
     preset = hou.pwd().globParms('preset', True)
