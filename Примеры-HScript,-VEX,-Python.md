@@ -56,6 +56,10 @@ foreach(int npt; npts) {
 Назначение пресетов в диджитал ассете
 
 ```python
+hou.pwd().hdaModule().foo()
+
+```
+```python
 def foo():
     parms = hou.pwd().globParms('preset', True)
     
