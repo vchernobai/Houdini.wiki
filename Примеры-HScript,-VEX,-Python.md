@@ -79,8 +79,10 @@ def foo():
 ```
 
 ### Подгрузка скрипта из внешнего файла
- 
+
+```python 
 import sys
 sys.path.insert(0, 'path_to_folder')
 
 import tool
+```
