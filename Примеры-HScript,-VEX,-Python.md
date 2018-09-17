@@ -53,7 +53,7 @@ foreach(int npt; npts) {
 
 ***
 
-### Назначение пресетов в диджитал ассете (Python)
+### Назначение пресетов в HDA (Python)
 
 >Edit Operator Type Properties / Scripts
 
@@ -77,3 +77,10 @@ def foo():
         hou.pwd().parm('parm1').set(2.5)
         hou.pwd().parm('parm3').set(0.5)
 ```
+
+### Подгрузка скрипта из внешнего файла
+ 
+import sys
+sys.path.insert(0, 'path_to_folder')
+
+import tool
