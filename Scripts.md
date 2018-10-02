@@ -1,6 +1,6 @@
 Список скриптов:
 
->Open Wiki
+>Open Wiki - открывает эту документацию в браузере
 
 >Separate Pieces
 
