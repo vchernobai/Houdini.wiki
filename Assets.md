@@ -1,5 +1,7 @@
 Список ассетов:
 
->Bisector Normals
+>_Bisector Normals_
 
->Generate Vectors
+>_Curve Resample_
+
+>_Generate Vectors_
