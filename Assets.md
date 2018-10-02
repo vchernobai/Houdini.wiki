@@ -2,6 +2,6 @@
 
 >_Bisector Normals (SOP)_ - ассет создает у точки вектор нормали, являющийся биссектрисой к ее граням. На вход подается кривая, она может быть как открытой, так и закрытой.
 
->_Curve Resample_
+>_Curve Resample (SOP)_ - 
 
->_Generate Vectors_
+>_Generate Vectors (SOP)_ - 
