@@ -97,7 +97,7 @@ tool.function()
 execfile('path_to_py_file')
 ```
 
->Создание и изменение переменной (Python)
+### Создание и изменение переменной (Python)
 
 ```python
 hou.hscript('setenv HIP = hip_path')
