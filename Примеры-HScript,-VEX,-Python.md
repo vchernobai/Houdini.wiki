@@ -7,30 +7,6 @@ ch(strcat("../Parm", detail(-1, "iteration", 0)+1))
 
 ***
 
-### Удаление точек между гранями с низким порогом угла между ними (Point Wrangler)
-
-```c++
-vector vec1, vec2; 
-
-int pt1 = neighbour(0, @ptnum, 0); 
-int pt2 = neighbour(0, @ptnum, 1); 
-
-vec1 = normalize(@P - point(0, "P", pt1)); 
-vec2 = normalize(@P - point(0, "P", pt2)); 
-
-float dot = dot(vec1, vec2); 
-
-int numneighbours = neighbourcount(0, @ptnum); 
-
-if (numneighbours == 2) { 
-    if (dot <= -ch("threshold")) { 
-        removepoint(0, @ptnum); 
-    } 
-} 
-```
-
-***
-
 ### Создание UV координат на кривой (Detail Wrangler)
 
 ```c++
@@ -78,6 +54,8 @@ def foo():
         hou.pwd().parm('parm3').set(0.5)
 ```
 
+***
+
 ### Подгрузка скрипта из внешнего файла (Python)
 
 ```python 
@@ -89,6 +67,8 @@ reload(tool)
 tool.function()
 ```
 
+***
+
 ### Pre-/Post-Render Script (Python)
 
 >Исполнение скрипта до или после рендера
@@ -96,6 +76,8 @@ tool.function()
 ```python
 execfile('path_to_py_file')
 ```
+
+***
 
 ### Создание и изменение переменной (Python)
 
