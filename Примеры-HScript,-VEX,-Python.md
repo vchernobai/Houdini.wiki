@@ -88,3 +88,11 @@ import tool
 reload(tool)
 tool.function()
 ```
+
+### Pre-/Post-Render Script (Python)
+
+>Исполнение скрипта до или после рендера
+
+```python
+execfile('path_to_py_file')
+```
