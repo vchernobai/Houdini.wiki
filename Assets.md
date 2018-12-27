@@ -1,7 +1,7 @@
 Список ассетов:
->_sRGBtoACEScg_
+>_sRGBtoACEScg_ (SHOP)
 
->_Lookdev LightRIG_
+>_Lookdev LightRIG_ (Object)
 
 >_Bisector Normals (SOP)_ - ассет создает у точки вектор нормали, являющийся биссектрисой к ее граням. На вход подается кривая, она может быть как открытой, так и закрытой.
 
