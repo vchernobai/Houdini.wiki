@@ -74,7 +74,7 @@ tool.function()
 >Исполнение скрипта до или после рендера
 
 ```python
-execfile('path_to_py_file')
+execfile(hou.getenv('HIP') + '/pre-render_script.py')
 ```
 
 ***
