@@ -1,6 +1,6 @@
 <img src="https://github.com/vchernobai/HoudiniTeam/blob/master/img/hqueue/hqueue_pic001.jpg" width="512">
 
-Рендер ферма использует встроенный в Houdini рендер-менеджер [HQueue](http://www.sidefx.com/docs/houdini/ref/hqueue.html). В ropnet это нода _HQueue Render_, в которую подключается нода мантры.
+Рендер ферма использует встроенный в Houdini рендер-менеджер [HQueue](http://www.sidefx.com/docs/houdini/ref/hqueue.html). В ropnet это нода _HQueue Render_, в которую подключается нода мантры. 
 
 Очень важно, чтобы все пути во всей сцены были назначены относительно переменной JOB, иначе машины на ферме их не найдут.
 
