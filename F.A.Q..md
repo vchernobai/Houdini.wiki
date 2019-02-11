@@ -65,3 +65,7 @@
  
 ### Документирование ассетов
 > _http://www.sidefx.com/docs/houdini/help/nodes.html_
+
+### Относительный путь к папке скрипта нюка (Nuke)
+> [python {nuke.script_directory()}]
+> [python {nuke.script_directory()}]../../render/001/shot01_light.mantra1.####.exr для того, чтобы переходить вверх по директориям добавляются символы _../_
