@@ -70,3 +70,10 @@
 > _[python {nuke.script_directory()}]_
 
 > _[python {nuke.script_directory()}]../../render/001/shot01_light.mantra1.####.exr_ для того, чтобы переходить вверх по директориям добавляются символы _../_
+
+***
+
+### Конвертация текстур в ACEScg (Houdini)
+
+> Сконвертировать текстуры в ACEScg можно нодой [OCIO Color Transform](https://www.sidefx.com/docs/houdini/nodes/vop/ocio_transform.html), делается это в Material Builder'е.
+
