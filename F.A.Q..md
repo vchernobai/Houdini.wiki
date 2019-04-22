@@ -77,3 +77,6 @@
 
 > Сконвертировать текстуры в ACEScg можно нодой [OCIO Color Transform](https://www.sidefx.com/docs/houdini/nodes/vop/ocio_transform.html), делается это в Material Builder'е.
 
+<img src="https://github.com/vchernobai/HoudiniTeam/blob/master/img/faq/ocioColorTransform.PNG">
+
+
