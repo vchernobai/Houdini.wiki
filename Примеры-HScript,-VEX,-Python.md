@@ -1,12 +1,3 @@
-### Использование Multiparm Block (Hscript)
-
->Экспрешн для использования внутри foreach'а
-```c++
-ch(strcat("../Parm", detail(-1, "iteration", 0)+1))
-```
-
-***
-
 ### Создание UV координат на кривой (Detail Wrangler)
 
 ```c++
