@@ -3,16 +3,32 @@
 ```c++
 
 int npts[] = primpoints(0, 0);
-int numberOfPoints = len(npts);
-int i = 0;
-vector sum = {0,0,0};
-
-foreach(int npt; npts) {
-    if (npt != 0) {
+float sum = 0;
+float values[];
+foreach(int npt; npts) 
+{
+    if (npt != 0) 
+    {
         vector p_p = point(0, "P" , npt) - point(0, "P" , npt-1);
         float length = length(p_p);
-        sum += set(length, 0, 0);
-        setpointattrib(0, "uv", npt, sum, "set");        
+        sum += length;
+        append(values, sum);
+    }
+}
+
+int unit = chi("unit");
+float value;
+foreach(int npt; npts) 
+{
+    if (npt != 0) 
+    {
+    if( unit ) 
+    {
+        value = values[npt-1]/values[-1];
+    } else {
+        value = values[npt-1];
+    }
+    setpointattrib(0, "curveu", npt, value, "set");  
     }
 }
 
