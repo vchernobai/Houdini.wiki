@@ -28,7 +28,7 @@ foreach(int npt; npts)
     } else {
         value = values[npt-1];
     }
-    setpointattrib(0, "curveu", npt, value, "set");  
+    setpointattrib(0, "__curveu", npt, value, "set");  
     }
 }
 
