@@ -34,6 +34,8 @@ foreach(int npt; npts)
 
 ```
 
+***
+
 ### Создание атрибута name из групп (Primitive Wrangler)
 
 ```c++
