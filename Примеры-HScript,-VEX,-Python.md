@@ -34,6 +34,22 @@ foreach(int npt; npts)
 
 ```
 
+### Создание атрибута name из групп (Primitive Wrangler)
+
+```c++
+
+string groups[]  = detailintrinsic(0, 'primitivegroups');
+int prims[];
+
+foreach( string grp; groups )
+{
+    int success = inprimgroup(0, grp, @primnum);
+    if( success ) s@name = grp;
+}
+
+
+```
+
 ***
 
 ### Назначение пресетов в HDA (Python)
