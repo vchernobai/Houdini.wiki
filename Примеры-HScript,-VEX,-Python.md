@@ -109,3 +109,18 @@ execfile(hou.getenv('HIP') + '/prerender_script.py')
 ```python
 hou.hscript('setenv HIP = hip_path')
 ```
+
+***
+
+### Удаление под камеру (Point Wrangle)
+
+```c++
+string cam = chs("cam_path");
+vector ndc = toNDC(cam, @P);
+float ov = `ch("overscan")`;
+
+if( ndc[0]+ov < 0 || ndc[0]-ov > 1 || ndc[1]+ov < 0 || ndc[1]-ov > 1 || ndc[2] > 0)
+{
+    removepoint(0, @ptnum);
+}
+```
