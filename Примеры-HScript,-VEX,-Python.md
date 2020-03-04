@@ -124,3 +124,11 @@ if( ndc[0]+ov < 0 || ndc[0]-ov > 1 || ndc[1]+ov < 0 || ndc[1]-ov > 1 || ndc[2] >
     removepoint(0, @ptnum);
 }
 ```
+
+***
+
+### Очистка кэша текстур  (Python)
+
+```python
+import hou
+hou.hscript("glcache -c;")
