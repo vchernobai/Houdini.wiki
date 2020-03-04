@@ -138,6 +138,7 @@ def main():
         reload = node.parm('reload')            
         if str(reload) != 'None':
             reload.pressButton()
+```
 
 ***
 
@@ -146,3 +147,4 @@ def main():
 ```python
 import hou
 hou.hscript("glcache -c;")
+```
