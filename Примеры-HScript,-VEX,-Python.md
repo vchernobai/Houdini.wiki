@@ -127,6 +127,20 @@ if( ndc[0]+ov < 0 || ndc[0]-ov > 1 || ndc[1]+ov < 0 || ndc[1]-ov > 1 || ndc[2] >
 
 ***
 
+### Перезагрузка всей геометрии в сцене  (Python)
+
+```python
+
+import hou
+def main():
+    allNodes = hou.node('/obj/').allSubChildren()      
+    for node in allNodes:
+        reload = node.parm('reload')            
+        if str(reload) != 'None':
+            reload.pressButton()
+
+***
+
 ### Очистка кэша текстур  (Python)
 
 ```python
