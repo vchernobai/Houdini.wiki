@@ -5,7 +5,8 @@ _sRGBtoACEScg_ (SHOP, MAT, COP)
 
 ***
 
-_Lookdev LightRIG_ (OBJ)
+_Lookdev LightRIG_ (OBJ, Mantra)
 > Ассет для быстрой настройки тернтейблов.
+Также позволяет сохранять текстуры и HDR карты сконвертированные в ACSEcg.
 
 ***
