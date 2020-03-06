@@ -7,7 +7,6 @@ int pt2 = neighbour(0, @ptnum, 1);
 vec1 = normalize(@P - point(0, "P", pt1));
 vec2 = normalize(@P - point(0, "P", pt2));
 
-float dot = dot(vec1, vec2);
 float degree = degrees(acos(dot(vec1, vec2)));
 
 float degree_threshold = chf("degree_threshold");
