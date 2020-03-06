@@ -1,3 +1,24 @@
+### Выделение точек с порогом по углу (Point Wrangler)
+
+```c++
+vector vec1, vec2, vec;
+int pt1 = neighbour(0, @ptnum, 0);
+int pt2 = neighbour(0, @ptnum, 1);
+vec1 = normalize(@P - point(0, "P", pt1));
+vec2 = normalize(@P - point(0, "P", pt2));
+
+float dot = dot(vec1, vec2);
+float degree = degrees(acos(dot(vec1, vec2)));
+
+float degree_threshold = chf("degree_threshold");
+
+if (degree > 180-degree_threshold) {
+    i@__low_angle = 1;
+}
+```
+
+***
+
 ### Создание U координаты на кривой (Detail Wrangler)
 
 ```c++
