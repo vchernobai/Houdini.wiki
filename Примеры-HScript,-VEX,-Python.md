@@ -167,3 +167,12 @@ def main():
 import hou
 hou.hscript("glcache -c;")
 ```
+
+***
+
+### Отмена записи работы скрипта в Undo  (Python)
+
+```python
+with hou.undos.disabler():
+    
+```
